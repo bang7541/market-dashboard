@@ -1,0 +1,275 @@
+{
+  "schema_version": "1.0",
+  "source": "Google Finance / Yonhap / Fortune / Xe / TradingView (2026-12-24 verified snapshot)",
+  "updated_at_utc": "2026-12-24T18:18:35+00:00",
+  "updated_at_kst": "2026-12-25 03:18 KST",
+  "updated_ok": 26,
+  "updated_failed": 0,
+  "tickers": {
+    "aapl": {
+      "symbol": "AAPL",
+      "price": 345.67,
+      "prev_close": 342.43,
+      "change_pct": 0.95,
+      "currency": "USD",
+      "exchange": "NASDAQ",
+      "market_time": "2026-12-24T18:05:00+00:00",
+      "market_time_kst": "2026-12-25 03:05 KST"
+    },
+    "anet": {
+      "symbol": "ANET",
+      "price": 234.54,
+      "prev_close": 231.83,
+      "change_pct": 1.17,
+      "currency": "USD",
+      "exchange": "NYSE",
+      "market_time": "2026-12-24T18:00:02+00:00",
+      "market_time_kst": "2026-12-25 03:00 KST"
+    },
+    "v": {
+      "symbol": "V",
+      "price": 447.41,
+      "prev_close": 440.46,
+      "change_pct": 1.58,
+      "currency": "USD",
+      "exchange": "NYSE",
+      "market_time": "2026-12-24T18:00:03+00:00",
+      "market_time_kst": "2026-12-25 03:00 KST"
+    },
+    "brkb": {
+      "symbol": "BRK-B",
+      "price": 587.84,
+      "prev_close": 585.34,
+      "change_pct": 0.43,
+      "currency": "USD",
+      "exchange": "NYSE",
+      "market_time": "2026-12-24T18:01:28+00:00",
+      "market_time_kst": "2026-12-25 03:01 KST"
+    },
+    "googl": {
+      "symbol": "GOOGL",
+      "price": 292.91,
+      "prev_close": 289.42,
+      "change_pct": 1.24,
+      "currency": "USD",
+      "exchange": "NASDAQ",
+      "market_time": "2026-12-24T18:05:00+00:00",
+      "market_time_kst": "2026-12-25 03:05 KST"
+    },
+    "ixic": {
+      "symbol": "^IXIC",
+      "price": 25187.15,
+      "prev_close": 25028.963,
+      "change_pct": 0.63,
+      "exchange": "INDEXNASDAQ",
+      "market_time": "2026-12-24T18:18:35+00:00",
+      "market_time_kst": "2026-12-25 03:18 KST"
+    },
+    "spx": {
+      "symbol": "^GSPC",
+      "price": 7430.93,
+      "prev_close": 7378.44,
+      "change_pct": 0.71,
+      "exchange": "INDEXSP",
+      "market_time": "2026-12-24T18:10:32+00:00",
+      "market_time_kst": "2026-12-25 03:10 KST"
+    },
+    "dji": {
+      "symbol": "^DJI",
+      "price": 50539.15,
+      "prev_close": 50106.46,
+      "change_pct": 0.86,
+      "exchange": "INDEXDJX",
+      "market_time": "2026-12-24T18:17:51+00:00",
+      "market_time_kst": "2026-12-25 03:17 KST"
+    },
+    "sox": {
+      "symbol": "^SOX",
+      "price": 9743.25,
+      "prev_close": 9831.265,
+      "change_pct": -0.90,
+      "exchange": "INDEXNASDAQ",
+      "market_time": "2026-12-24T18:18:01+00:00",
+      "market_time_kst": "2026-12-25 03:18 KST"
+    },
+    "rut": {
+      "symbol": "^RUT",
+      "price": 2701.40,
+      "prev_close": 2688.7798,
+      "change_pct": 0.47,
+      "exchange": "INDEXRUSSELL",
+      "market_time": "2026-12-24T18:02:40+00:00",
+      "market_time_kst": "2026-12-25 03:02 KST"
+    },
+    "us10y": {
+      "symbol": "^TNX",
+      "price": 5.030,
+      "prev_close": 5.020,
+      "change_bp": 1.0,
+      "change_pct": 0.20,
+      "market_time": "2026-12-24T18:00:00+00:00",
+      "market_time_kst": "2026-12-24 기준"
+    },
+    "vix": {
+      "symbol": "^VIX",
+      "price": 14.77,
+      "prev_close": 15.68,
+      "change_pct": -5.80,
+      "exchange": "INDEXCBOE",
+      "market_time": "2026-12-24T18:03:46+00:00",
+      "market_time_kst": "2026-12-25 03:03 KST"
+    },
+    "gold_intl": {
+      "symbol": "GC=F",
+      "price": 3637.00,
+      "prev_close": 3581.00,
+      "change_pct": 1.56,
+      "currency": "USD",
+      "market_time": "2026-12-24T14:25:00+00:00",
+      "market_time_kst": "2026-12-24 23:25 KST"
+    },
+    "silver": {
+      "symbol": "SI=F",
+      "price": 42.000,
+      "prev_close": 42.900,
+      "change_pct": -2.10,
+      "currency": "USD",
+      "market_time": "2026-12-24T14:25:00+00:00",
+      "market_time_kst": "2026-12-24 23:25 KST"
+    },
+    "btc_usd": {
+      "symbol": "BTC-USD",
+      "price": 49080,
+      "prev_close": 47018,
+      "change_pct": 4.38,
+      "currency": "USD",
+      "market_time": "2026-12-24T18:17:00+00:00",
+      "market_time_kst": "2026-12-25 03:17 KST"
+    },
+    "eth_usd": {
+      "symbol": "ETH-USD",
+      "price": 1557,
+      "prev_close": 1524,
+      "change_pct": 2.13,
+      "currency": "USD",
+      "market_time": "2026-12-24T18:17:00+00:00",
+      "market_time_kst": "2026-12-25 03:17 KST"
+    },
+    "usdkrw": {
+      "symbol": "KRW=X",
+      "price": 1333.29,
+      "prev_close": 1337.25,
+      "change_pct": -0.30,
+      "currency": "KRW",
+      "market_time": "2026-12-24T15:00:00+00:00",
+      "market_time_kst": "2026-12-25 00:00 KST"
+    },
+    "jpykrw": {
+      "symbol": "JPYKRW=X*100",
+      "price": 823.72,
+      "prev_close": 826.39,
+      "change_pct": -0.32,
+      "currency": "KRW",
+      "market_time": "2026-12-24T18:17:00+00:00",
+      "market_time_kst": "2026-12-25 03:17 KST"
+    },
+    "eurkrw": {
+      "symbol": "EURKRW=X",
+      "price": 1428.85,
+      "prev_close": 1427.90,
+      "change_pct": 0.07,
+      "currency": "KRW",
+      "market_time": "2026-12-24T18:15:00+00:00",
+      "market_time_kst": "2026-12-25 03:15 KST"
+    },
+    "cnykrw": {
+      "symbol": "CNYKRW=X",
+      "price": 199.34,
+      "prev_close": 199.32,
+      "change_pct": 0.01,
+      "currency": "KRW",
+      "market_time": "2026-12-24T00:55:00+00:00",
+      "market_time_kst": "2026-12-24 09:55 KST"
+    },
+    "gbpkrw": {
+      "symbol": "GBPKRW=X",
+      "price": 1707.82,
+      "prev_close": 1704.92,
+      "change_pct": 0.17,
+      "currency": "KRW",
+      "market_time": "2026-12-24T18:10:00+00:00",
+      "market_time_kst": "2026-12-25 03:10 KST"
+    },
+    "dxy": {
+      "symbol": "DX-Y.NYB",
+      "price": 106.092,
+      "prev_close": 106.400,
+      "change_pct": -0.29,
+      "market_time": "2026-12-24T18:00:00+00:00",
+      "market_time_kst": "2026-12-24 기준"
+    },
+    "kospi": {
+      "symbol": "^KS11",
+      "price": 5246.43,
+      "prev_close": 5223.44,
+      "change_pct": 0.44,
+      "exchange": "KRX",
+      "market_time": "2026-12-24T11:05:40+00:00",
+      "market_time_kst": "2026-12-24 15:30 마감"
+    },
+    "kosdaq": {
+      "symbol": "^KQ11",
+      "price": 737.23,
+      "prev_close": 740.53,
+      "change_pct": -0.45,
+      "exchange": "KRX",
+      "market_time": "2026-12-24T06:30:00+00:00",
+      "market_time_kst": "2026-12-24 15:30 마감"
+    },
+    "n225": {
+      "symbol": "^N225",
+      "price": 60615.39,
+      "prev_close": 60196.63,
+      "change_pct": 0.70,
+      "exchange": "INDEXNIKKEI",
+      "market_time": "2026-12-24T06:45:03+00:00",
+      "market_time_kst": "2026-12-24 15:45 마감"
+    },
+    "hsi": {
+      "symbol": "^HSI",
+      "price": 22697.41,
+      "prev_close": 22593.49,
+      "change_pct": 0.46,
+      "exchange": "INDEXHANGSENG",
+      "market_time": "2026-12-24T04:09:14+00:00",
+      "market_time_kst": "2026-12-24 13:09 KST"
+    },
+    "ssec": {
+      "symbol": "000001.SS",
+      "price": 3583.72,
+      "prev_close": 3578.6267,
+      "change_pct": 0.14,
+      "exchange": "SHA",
+      "market_time": "2026-12-24T07:00:30+00:00",
+      "market_time_kst": "2026-12-24 16:00 마감"
+    },
+    "twii": {
+      "symbol": "^TWII",
+      "price": 38040.02,
+      "prev_close": 37271.13,
+      "change_pct": 2.06,
+      "exchange": "TPE",
+      "market_time": "2026-12-24T05:33:25+00:00",
+      "market_time_kst": "2026-12-24 14:33 마감"
+    },
+    "nifty": {
+      "symbol": "^NSEI",
+      "price": 25280.40,
+      "prev_close": 25526.00,
+      "change_pct": -0.96,
+      "exchange": "INDEXNSE",
+      "market_time": "2026-12-24T10:11:08+00:00",
+      "market_time_kst": "2026-12-24 19:11 KST"
+    }
+  }
+}
