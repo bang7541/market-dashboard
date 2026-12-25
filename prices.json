@@ -1,8 +1,8 @@
 {
   "schema_version": "1.1",
   "source": "Yahoo Finance v8 chart API (GitHub Actions, true daily prev_close)",
-  "updated_at_utc": "2026-12-25T18:03:57.455745+00:00",
-  "updated_at_kst": "2026-12-26 03:03 KST",
+  "updated_at_utc": "2026-12-25T18:59:27.953559+00:00",
+  "updated_at_kst": "2026-12-26 03:59 KST",
   "updated_ok": 34,
   "updated_failed": 0,
   "tickers": {
@@ -2948,13 +2948,13 @@
     },
     "btc_usd": {
       "symbol": "BTC-USD",
-      "price": 49350.09,
+      "price": 49458.93,
       "prev_close": 49187.4961,
       "prev_close_source": "history[2026-12-24]",
       "currency": "USD",
       "exchange": "CCC",
-      "market_time": "2026-12-25T18:03:55+00:00",
-      "market_time_kst": "2026-12-26 03:03 KST",
+      "market_time": "2026-12-25T18:59:24+00:00",
+      "market_time_kst": "2026-12-26 03:59 KST",
       "history": [
         {
           "t": "2026-11-26",
@@ -3193,21 +3193,21 @@
           "o": 49192.8125,
           "h": 50582.8398,
           "l": 49099.4258,
-          "c": 49350.0898,
-          "v": 29999034368
+          "c": 49458.9297,
+          "v": 28405987328
         }
       ],
-      "change_pct": 0.33
+      "change_pct": 0.55
     },
     "eth_usd": {
       "symbol": "ETH-USD",
-      "price": 1570.01,
+      "price": 1575.46,
       "prev_close": 1559.9957,
       "prev_close_source": "history[2026-12-24]",
       "currency": "USD",
       "exchange": "CCC",
-      "market_time": "2026-12-25T18:03:53+00:00",
-      "market_time_kst": "2026-12-26 03:03 KST",
+      "market_time": "2026-12-25T18:59:28+00:00",
+      "market_time_kst": "2026-12-26 03:59 KST",
       "history": [
         {
           "t": "2026-11-26",
@@ -3446,11 +3446,11 @@
           "o": 1560.1012,
           "h": 1621.7766,
           "l": 1555.7148,
-          "c": 1570.01,
-          "v": 10267980800
+          "c": 1575.46,
+          "v": 9610407936
         }
       ],
-      "change_pct": 0.64
+      "change_pct": 0.99
     },
     "gold_intl": {
       "symbol": "GC=F",
@@ -3997,13 +3997,13 @@
     },
     "usdkrw": {
       "symbol": "KRW=X",
-      "price": 1342.14,
+      "price": 1339.17,
       "prev_close": 1336.25,
       "prev_close_source": "history[2026-12-24]",
       "currency": "KRW",
       "exchange": "CCY",
-      "market_time": "2026-12-25T15:53:03+00:00",
-      "market_time_kst": "2026-12-26 00:53 KST",
+      "market_time": "2026-12-25T18:29:36+00:00",
+      "market_time_kst": "2026-12-26 03:29 KST",
       "history": [
         {
           "t": "2026-11-25",
@@ -4184,13 +4184,13 @@
         {
           "t": "2026-12-25",
           "o": 1332.98,
-          "h": 1342.17,
+          "h": 1342.3,
           "l": 1332.45,
-          "c": 1342.14,
+          "c": 1339.17,
           "v": 0
         }
       ],
-      "change_pct": 0.44
+      "change_pct": 0.22
     },
     "eurkrw": {
       "symbol": "EURKRW=X",
@@ -4391,20 +4391,20 @@
     },
     "cnykrw": {
       "symbol": "CNYKRW=X",
-      "price": 200.858,
-      "prev_close": 200.858,
+      "price": 200.384,
+      "prev_close": 200.384,
       "prev_close_source": "fallback.current_price",
       "currency": "KRW",
       "exchange": "CCY",
-      "market_time": "2026-12-25T16:18:09+00:00",
-      "market_time_kst": "2026-12-26 01:18 KST",
+      "market_time": "2026-12-25T18:58:07+00:00",
+      "market_time_kst": "2026-12-26 03:58 KST",
       "history": [
         {
           "t": "2026-12-25",
           "o": 199.516,
           "h": 200.962,
           "l": 199.419,
-          "c": 200.858,
+          "c": 200.384,
           "v": 0
         }
       ],
@@ -4417,8 +4417,8 @@
       "prev_close_source": "history[2026-12-24]",
       "currency": "KRW",
       "exchange": "CCY",
-      "market_time": "2026-12-25T16:18:09+00:00",
-      "market_time_kst": "2026-12-26 01:18 KST",
+      "market_time": "2026-12-25T18:28:11+00:00",
+      "market_time_kst": "2026-12-26 03:28 KST",
       "history": [
         {
           "t": "2026-11-25",
@@ -6145,13 +6145,13 @@
     },
     "jpykrw": {
       "symbol": "JPYKRW=X*100",
-      "price": 829.51,
+      "price": 827.67,
       "prev_close": 825.82,
       "prev_close_source": "derived(usdkrw.prev_close/usdjpy.prev_close)",
-      "change_pct": 0.45,
+      "change_pct": 0.22,
       "currency": "KRW",
-      "market_time": "2026-12-25T15:53:03+00:00",
-      "market_time_kst": "2026-12-26 00:53 KST",
+      "market_time": "2026-12-25T18:29:36+00:00",
+      "market_time_kst": "2026-12-26 03:29 KST",
       "history": [
         {
           "t": "2026-11-25",
@@ -6332,9 +6332,9 @@
         {
           "t": "2026-12-25",
           "o": 823.16,
-          "h": 829.95,
+          "h": 830.03,
           "l": 822.58,
-          "c": 829.51,
+          "c": 827.67,
           "v": 0
         }
       ]
