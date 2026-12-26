@@ -1,8 +1,8 @@
 {
   "schema_version": "1.1",
   "source": "Yahoo Finance v8 chart API (GitHub Actions, true daily prev_close)",
-  "updated_at_utc": "2026-12-26T05:16:43.383443+00:00",
-  "updated_at_kst": "2026-12-26 14:16 KST",
+  "updated_at_utc": "2026-12-26T06:10:09.900903+00:00",
+  "updated_at_kst": "2026-12-26 15:10 KST",
   "updated_ok": 34,
   "updated_failed": 0,
   "tickers": {
@@ -2948,13 +2948,13 @@
     },
     "btc_usd": {
       "symbol": "BTC-USD",
-      "price": 48934.64,
+      "price": 48939.96,
       "prev_close": 49187.4961,
       "prev_close_source": "history[2026-12-24]",
       "currency": "USD",
       "exchange": "CCC",
-      "market_time": "2026-12-26T05:16:43+00:00",
-      "market_time_kst": "2026-12-26 14:16 KST",
+      "market_time": "2026-12-26T06:10:11+00:00",
+      "market_time_kst": "2026-12-26 15:10 KST",
       "history": [
         {
           "t": "2026-11-26",
@@ -3193,21 +3193,21 @@
           "o": 49857.8828,
           "h": 50038.7812,
           "l": 48758.3438,
-          "c": 48934.6406,
-          "v": 26952251392
+          "c": 48939.9609,
+          "v": 26375628800
         }
       ],
-      "change_pct": -0.51
+      "change_pct": -0.5
     },
     "eth_usd": {
       "symbol": "ETH-USD",
-      "price": 1558.33,
+      "price": 1558.8,
       "prev_close": 1559.9957,
       "prev_close_source": "history[2026-12-24]",
       "currency": "USD",
       "exchange": "CCC",
-      "market_time": "2026-12-26T05:16:38+00:00",
-      "market_time_kst": "2026-12-26 14:16 KST",
+      "market_time": "2026-12-26T06:10:12+00:00",
+      "market_time_kst": "2026-12-26 15:10 KST",
       "history": [
         {
           "t": "2026-11-26",
@@ -3446,11 +3446,11 @@
           "o": 1587.8922,
           "h": 1592.502,
           "l": 1552.1602,
-          "c": 1558.33,
-          "v": 9612872704
+          "c": 1558.8,
+          "v": 9428186112
         }
       ],
-      "change_pct": -0.11
+      "change_pct": -0.08
     },
     "gold_intl": {
       "symbol": "GC=F",
