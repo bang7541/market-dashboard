@@ -1,8 +1,8 @@
 {
   "schema_version": "1.1",
   "source": "Yahoo Finance v8 chart API (GitHub Actions, true daily prev_close)",
-  "updated_at_utc": "2026-12-26T15:47:41.754657+00:00",
-  "updated_at_kst": "2026-12-27 00:47 KST",
+  "updated_at_utc": "2026-12-26T16:32:34.731231+00:00",
+  "updated_at_kst": "2026-12-27 01:32 KST",
   "updated_ok": 34,
   "updated_failed": 0,
   "tickers": {
@@ -2948,13 +2948,13 @@
     },
     "btc_usd": {
       "symbol": "BTC-USD",
-      "price": 49331.47,
+      "price": 49267.2,
       "prev_close": 49856.1289,
       "prev_close_source": "history[2026-12-25]",
       "currency": "USD",
       "exchange": "CCC",
-      "market_time": "2026-12-26T15:47:39+00:00",
-      "market_time_kst": "2026-12-27 00:47 KST",
+      "market_time": "2026-12-26T16:32:36+00:00",
+      "market_time_kst": "2026-12-27 01:32 KST",
       "history": [
         {
           "t": "2026-11-27",
@@ -3193,21 +3193,21 @@
           "o": 49857.8828,
           "h": 50038.7812,
           "l": 48717.707,
-          "c": 49331.4688,
-          "v": 17388849152
+          "c": 49267.1992,
+          "v": 17043201024
         }
       ],
-      "change_pct": -1.05
+      "change_pct": -1.18
     },
     "eth_usd": {
       "symbol": "ETH-USD",
-      "price": 1573.86,
+      "price": 1572.7,
       "prev_close": 1587.8247,
       "prev_close_source": "history[2026-12-25]",
       "currency": "USD",
       "exchange": "CCC",
-      "market_time": "2026-12-26T15:47:42+00:00",
-      "market_time_kst": "2026-12-27 00:47 KST",
+      "market_time": "2026-12-26T16:32:34+00:00",
+      "market_time_kst": "2026-12-27 01:32 KST",
       "history": [
         {
           "t": "2026-11-27",
@@ -3446,11 +3446,11 @@
           "o": 1587.8922,
           "h": 1592.502,
           "l": 1552.1602,
-          "c": 1573.86,
-          "v": 6625975296
+          "c": 1572.7,
+          "v": 6435031040
         }
       ],
-      "change_pct": -0.88
+      "change_pct": -0.95
     },
     "gold_intl": {
       "symbol": "GC=F",
