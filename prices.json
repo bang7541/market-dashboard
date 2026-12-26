@@ -1,8 +1,8 @@
 {
   "schema_version": "1.1",
   "source": "Yahoo Finance v8 chart API (GitHub Actions, true daily prev_close)",
-  "updated_at_utc": "2026-12-26T03:41:14.081475+00:00",
-  "updated_at_kst": "2026-12-26 12:41 KST",
+  "updated_at_utc": "2026-12-26T04:28:47.656222+00:00",
+  "updated_at_kst": "2026-12-26 13:28 KST",
   "updated_ok": 34,
   "updated_failed": 0,
   "tickers": {
@@ -2948,13 +2948,13 @@
     },
     "btc_usd": {
       "symbol": "BTC-USD",
-      "price": 49483.08,
+      "price": 48810.06,
       "prev_close": 49187.4961,
       "prev_close_source": "history[2026-12-24]",
       "currency": "USD",
       "exchange": "CCC",
-      "market_time": "2026-12-26T03:41:06+00:00",
-      "market_time_kst": "2026-12-26 12:41 KST",
+      "market_time": "2026-12-26T04:28:47+00:00",
+      "market_time_kst": "2026-12-26 13:28 KST",
       "history": [
         {
           "t": "2026-11-26",
@@ -3192,22 +3192,22 @@
           "t": "2026-12-26",
           "o": 49857.8828,
           "h": 50038.7812,
-          "l": 49330.3516,
-          "c": 49483.0781,
-          "v": 26318243840
+          "l": 48785.2539,
+          "c": 48810.0586,
+          "v": 26999808000
         }
       ],
-      "change_pct": 0.6
+      "change_pct": -0.77
     },
     "eth_usd": {
       "symbol": "ETH-USD",
-      "price": 1574.32,
+      "price": 1553.6,
       "prev_close": 1559.9957,
       "prev_close_source": "history[2026-12-24]",
       "currency": "USD",
       "exchange": "CCC",
-      "market_time": "2026-12-26T03:41:04+00:00",
-      "market_time_kst": "2026-12-26 12:41 KST",
+      "market_time": "2026-12-26T04:28:45+00:00",
+      "market_time_kst": "2026-12-26 13:28 KST",
       "history": [
         {
           "t": "2026-11-26",
@@ -3445,12 +3445,12 @@
           "t": "2026-12-26",
           "o": 1587.8922,
           "h": 1592.502,
-          "l": 1567.9762,
-          "c": 1574.3199,
-          "v": 9394981888
+          "l": 1553.9113,
+          "c": 1553.6,
+          "v": 9582222336
         }
       ],
-      "change_pct": 0.92
+      "change_pct": -0.41
     },
     "gold_intl": {
       "symbol": "GC=F",
@@ -4002,8 +4002,8 @@
       "prev_close_source": "history[2026-12-24]",
       "currency": "KRW",
       "exchange": "CCY",
-      "market_time": "2026-12-25T21:55:45+00:00",
-      "market_time_kst": "2026-12-26 06:55 KST",
+      "market_time": "2026-12-26T04:26:44+00:00",
+      "market_time_kst": "2026-12-26 13:26 KST",
       "history": [
         {
           "t": "2026-11-25",
@@ -4179,6 +4179,14 @@
           "h": 1337.51,
           "l": 1331.33,
           "c": 1336.25,
+          "v": 0
+        },
+        {
+          "t": "2026-12-26",
+          "o": 1332.78,
+          "h": 1332.78,
+          "l": 1332.78,
+          "c": 1332.78,
           "v": 0
         }
       ],
@@ -4375,20 +4383,20 @@
     },
     "cnykrw": {
       "symbol": "CNYKRW=X",
-      "price": 199.428,
-      "prev_close": 199.428,
+      "price": 199.564,
+      "prev_close": 199.564,
       "prev_close_source": "fallback.current_price",
       "currency": "KRW",
       "exchange": "CCY",
-      "market_time": "2026-12-25T21:58:10+00:00",
-      "market_time_kst": "2026-12-26 06:58 KST",
+      "market_time": "2026-12-26T04:28:11+00:00",
+      "market_time_kst": "2026-12-26 13:28 KST",
       "history": [
         {
-          "t": "2026-12-25",
-          "o": 199.516,
-          "h": 200.962,
-          "l": 199.419,
-          "c": 199.428,
+          "t": "2026-12-26",
+          "o": 199.564,
+          "h": 199.564,
+          "l": 199.564,
+          "c": 199.564,
           "v": 0
         }
       ],
@@ -6142,8 +6150,8 @@
       "prev_close_source": "derived(usdkrw.prev_close/usdjpy.prev_close)",
       "change_pct": -0.25,
       "currency": "KRW",
-      "market_time": "2026-12-25T21:55:45+00:00",
-      "market_time_kst": "2026-12-26 06:55 KST",
+      "market_time": "2026-12-26T04:26:44+00:00",
+      "market_time_kst": "2026-12-26 13:26 KST",
       "history": [
         {
           "t": "2026-11-25",
