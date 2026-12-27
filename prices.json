@@ -1,8 +1,8 @@
 {
   "schema_version": "1.1",
   "source": "Yahoo Finance v8 chart API (GitHub Actions, true daily prev_close)",
-  "updated_at_utc": "2026-12-27T07:25:08.392789+00:00",
-  "updated_at_kst": "2026-12-27 16:25 KST",
+  "updated_at_utc": "2026-12-27T08:16:26.454300+00:00",
+  "updated_at_kst": "2026-12-27 17:16 KST",
   "updated_ok": 34,
   "updated_failed": 0,
   "tickers": {
@@ -2940,13 +2940,13 @@
     },
     "btc_usd": {
       "symbol": "BTC-USD",
-      "price": 49490.13,
+      "price": 49620.87,
       "prev_close": 49297.6445,
       "prev_close_source": "history[2026-12-26]",
       "currency": "USD",
       "exchange": "CCC",
-      "market_time": "2026-12-27T07:25:08+00:00",
-      "market_time_kst": "2026-12-27 16:25 KST",
+      "market_time": "2026-12-27T08:16:01+00:00",
+      "market_time_kst": "2026-12-27 17:16 KST",
       "history": [
         {
           "t": "2026-11-28",
@@ -3183,23 +3183,23 @@
         {
           "t": "2026-12-27",
           "o": 49297.4648,
-          "h": 49539.1445,
+          "h": 49624.4727,
           "l": 49126.2188,
-          "c": 49490.1289,
-          "v": 11664820224
+          "c": 49620.8711,
+          "v": 11771696128
         }
       ],
-      "change_pct": 0.39
+      "change_pct": 0.66
     },
     "eth_usd": {
       "symbol": "ETH-USD",
-      "price": 1585.09,
+      "price": 1591.85,
       "prev_close": 1578.0806,
       "prev_close_source": "history[2026-12-26]",
       "currency": "USD",
       "exchange": "CCC",
-      "market_time": "2026-12-27T07:25:01+00:00",
-      "market_time_kst": "2026-12-27 16:25 KST",
+      "market_time": "2026-12-27T08:16:05+00:00",
+      "market_time_kst": "2026-12-27 17:16 KST",
       "history": [
         {
           "t": "2026-11-28",
@@ -3436,13 +3436,13 @@
         {
           "t": "2026-12-27",
           "o": 1578.0779,
-          "h": 1586.8488,
+          "h": 1592.0751,
           "l": 1574.6176,
-          "c": 1585.09,
-          "v": 4246049536
+          "c": 1591.85,
+          "v": 4248306432
         }
       ],
-      "change_pct": 0.44
+      "change_pct": 0.87
     },
     "gold_intl": {
       "symbol": "GC=F",
