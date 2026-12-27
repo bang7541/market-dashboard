@@ -1,8 +1,8 @@
 {
   "schema_version": "1.1",
   "source": "Yahoo Finance v8 chart API (GitHub Actions, true daily prev_close)",
-  "updated_at_utc": "2026-12-27T17:29:08.109937+00:00",
-  "updated_at_kst": "2026-12-28 02:29 KST",
+  "updated_at_utc": "2026-12-27T18:03:09.167368+00:00",
+  "updated_at_kst": "2026-12-28 03:03 KST",
   "updated_ok": 34,
   "updated_failed": 0,
   "tickers": {
@@ -2940,13 +2940,13 @@
     },
     "btc_usd": {
       "symbol": "BTC-USD",
-      "price": 49888.41,
+      "price": 50168.08,
       "prev_close": 49297.6445,
       "prev_close_source": "history[2026-12-26]",
       "currency": "USD",
       "exchange": "CCC",
-      "market_time": "2026-12-27T17:29:08+00:00",
-      "market_time_kst": "2026-12-28 02:29 KST",
+      "market_time": "2026-12-27T18:03:10+00:00",
+      "market_time_kst": "2026-12-28 03:03 KST",
       "history": [
         {
           "t": "2026-11-28",
@@ -3183,23 +3183,23 @@
         {
           "t": "2026-12-27",
           "o": 49297.4648,
-          "h": 50029.5078,
+          "h": 50103.7148,
           "l": 49126.2188,
-          "c": 49888.4102,
-          "v": 13680949248
+          "c": 50168.0781,
+          "v": 13599996928
         }
       ],
-      "change_pct": 1.2
+      "change_pct": 1.77
     },
     "eth_usd": {
       "symbol": "ETH-USD",
-      "price": 1596.31,
+      "price": 1608.94,
       "prev_close": 1578.0806,
       "prev_close_source": "history[2026-12-26]",
       "currency": "USD",
       "exchange": "CCC",
-      "market_time": "2026-12-27T17:29:07+00:00",
-      "market_time_kst": "2026-12-28 02:29 KST",
+      "market_time": "2026-12-27T18:03:10+00:00",
+      "market_time_kst": "2026-12-28 03:03 KST",
       "history": [
         {
           "t": "2026-11-28",
@@ -3436,13 +3436,13 @@
         {
           "t": "2026-12-27",
           "o": 1578.0779,
-          "h": 1600.0597,
+          "h": 1607.432,
           "l": 1574.6176,
-          "c": 1596.3101,
-          "v": 4896143872
+          "c": 1608.9399,
+          "v": 5008275968
         }
       ],
-      "change_pct": 1.16
+      "change_pct": 1.96
     },
     "gold_intl": {
       "symbol": "GC=F",
@@ -4356,8 +4356,8 @@
       "prev_close_source": "fallback.current_price",
       "currency": "KRW",
       "exchange": "CCY",
-      "market_time": "2026-12-27T16:40:45+00:00",
-      "market_time_kst": "2026-12-28 01:40 KST",
+      "market_time": "2026-12-27T17:55:41+00:00",
+      "market_time_kst": "2026-12-28 02:55 KST",
       "history": [
         {
           "t": "2026-12-27",
@@ -4372,13 +4372,13 @@
     },
     "gbpkrw": {
       "symbol": "GBPKRW=X",
-      "price": 1704.03,
+      "price": 1703.77,
       "prev_close": 1703.64,
       "prev_close_source": "history[2026-12-24]",
       "currency": "KRW",
       "exchange": "CCY",
-      "market_time": "2026-12-27T16:40:45+00:00",
-      "market_time_kst": "2026-12-28 01:40 KST",
+      "market_time": "2026-12-27T17:55:41+00:00",
+      "market_time_kst": "2026-12-28 02:55 KST",
       "history": [
         {
           "t": "2026-11-25",
@@ -4560,12 +4560,12 @@
           "t": "2026-12-27",
           "o": 1704.03,
           "h": 1704.03,
-          "l": 1704.03,
-          "c": 1704.03,
+          "l": 1703.77,
+          "c": 1703.77,
           "v": 0
         }
       ],
-      "change_pct": 0.02
+      "change_pct": 0.01
     },
     "dxy": {
       "symbol": "DX-Y.NYB",
