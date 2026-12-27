@@ -1,8 +1,8 @@
 {
   "schema_version": "1.1",
   "source": "Yahoo Finance v8 chart API (GitHub Actions, true daily prev_close)",
-  "updated_at_utc": "2026-12-27T13:06:01.724874+00:00",
-  "updated_at_kst": "2026-12-27 22:06 KST",
+  "updated_at_utc": "2026-12-27T13:55:53.046083+00:00",
+  "updated_at_kst": "2026-12-27 22:55 KST",
   "updated_ok": 34,
   "updated_failed": 0,
   "tickers": {
@@ -2940,13 +2940,13 @@
     },
     "btc_usd": {
       "symbol": "BTC-USD",
-      "price": 49769.85,
+      "price": 49534.1,
       "prev_close": 49297.6445,
       "prev_close_source": "history[2026-12-26]",
       "currency": "USD",
       "exchange": "CCC",
-      "market_time": "2026-12-27T13:06:00+00:00",
-      "market_time_kst": "2026-12-27 22:06 KST",
+      "market_time": "2026-12-27T13:55:52+00:00",
+      "market_time_kst": "2026-12-27 22:55 KST",
       "history": [
         {
           "t": "2026-11-28",
@@ -3185,21 +3185,21 @@
           "o": 49297.4648,
           "h": 50029.5078,
           "l": 49126.2188,
-          "c": 49769.8516,
-          "v": 12320335872
+          "c": 49534.1016,
+          "v": 12891668480
         }
       ],
-      "change_pct": 0.96
+      "change_pct": 0.48
     },
     "eth_usd": {
       "symbol": "ETH-USD",
-      "price": 1592.02,
+      "price": 1581.8,
       "prev_close": 1578.0806,
       "prev_close_source": "history[2026-12-26]",
       "currency": "USD",
       "exchange": "CCC",
-      "market_time": "2026-12-27T13:06:00+00:00",
-      "market_time_kst": "2026-12-27 22:06 KST",
+      "market_time": "2026-12-27T13:55:52+00:00",
+      "market_time_kst": "2026-12-27 22:55 KST",
       "history": [
         {
           "t": "2026-11-28",
@@ -3438,11 +3438,11 @@
           "o": 1578.0779,
           "h": 1599.479,
           "l": 1574.6176,
-          "c": 1592.02,
-          "v": 4359794688
+          "c": 1581.8,
+          "v": 4578446848
         }
       ],
-      "change_pct": 0.88
+      "change_pct": 0.24
     },
     "gold_intl": {
       "symbol": "GC=F",
