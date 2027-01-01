@@ -1,8 +1,8 @@
 {
   "schema_version": "1.1",
   "source": "Yahoo Finance v8 chart API (GitHub Actions, true daily prev_close)",
-  "updated_at_utc": "2027-01-01T10:33:26.705060+00:00",
-  "updated_at_kst": "2027-01-01 19:33 KST",
+  "updated_at_utc": "2027-01-01T11:28:19.858233+00:00",
+  "updated_at_kst": "2027-01-01 20:28 KST",
   "updated_ok": 34,
   "updated_failed": 0,
   "tickers": {
@@ -3068,13 +3068,13 @@
     },
     "btc_usd": {
       "symbol": "BTC-USD",
-      "price": 49412.39,
+      "price": 49510.61,
       "prev_close": 49323.1875,
       "prev_close_source": "history[2026-12-31]",
       "currency": "USD",
       "exchange": "CCC",
-      "market_time": "2027-01-01T10:33:26+00:00",
-      "market_time_kst": "2027-01-01 19:33 KST",
+      "market_time": "2027-01-01T11:28:17+00:00",
+      "market_time_kst": "2027-01-01 20:28 KST",
       "history": [
         {
           "t": "2026-12-03",
@@ -3311,23 +3311,23 @@
         {
           "t": "2027-01-01",
           "o": 49322.4375,
-          "h": 49531.6289,
+          "h": 49581.5977,
           "l": 49060.9336,
-          "c": 49412.3906,
-          "v": 20429137920
+          "c": 49510.6094,
+          "v": 19374780416
         }
       ],
-      "change_pct": 0.18
+      "change_pct": 0.38
     },
     "eth_usd": {
       "symbol": "ETH-USD",
-      "price": 1612.66,
+      "price": 1616.56,
       "prev_close": 1597.6094,
       "prev_close_source": "history[2026-12-31]",
       "currency": "USD",
       "exchange": "CCC",
-      "market_time": "2027-01-01T10:33:24+00:00",
-      "market_time_kst": "2027-01-01 19:33 KST",
+      "market_time": "2027-01-01T11:28:19+00:00",
+      "market_time_kst": "2027-01-01 20:28 KST",
       "history": [
         {
           "t": "2026-12-03",
@@ -3564,13 +3564,13 @@
         {
           "t": "2027-01-01",
           "o": 1597.6152,
-          "h": 1614.0314,
+          "h": 1618.1129,
           "l": 1584.8401,
-          "c": 1612.66,
-          "v": 7256385536
+          "c": 1616.5601,
+          "v": 7206241792
         }
       ],
-      "change_pct": 0.94
+      "change_pct": 1.19
     },
     "gold_intl": {
       "symbol": "GC=F",
@@ -4540,8 +4540,8 @@
       "prev_close_source": "fallback.current_price",
       "currency": "KRW",
       "exchange": "CCY",
-      "market_time": "2027-01-01T10:30:41+00:00",
-      "market_time_kst": "2027-01-01 19:30 KST",
+      "market_time": "2027-01-01T10:55:41+00:00",
+      "market_time_kst": "2027-01-01 19:55 KST",
       "history": [
         {
           "t": "2027-01-01",
