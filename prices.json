@@ -1,8 +1,8 @@
 {
   "schema_version": "1.1",
   "source": "Yahoo Finance v8 chart API (GitHub Actions, true daily prev_close)",
-  "updated_at_utc": "2027-01-01T18:04:59.850445+00:00",
-  "updated_at_kst": "2027-01-02 03:04 KST",
+  "updated_at_utc": "2027-01-01T19:01:22.382285+00:00",
+  "updated_at_kst": "2027-01-02 04:01 KST",
   "updated_ok": 34,
   "updated_failed": 0,
   "tickers": {
@@ -3068,13 +3068,13 @@
     },
     "btc_usd": {
       "symbol": "BTC-USD",
-      "price": 49120.38,
+      "price": 48915.28,
       "prev_close": 49323.1875,
       "prev_close_source": "history[2026-12-31]",
       "currency": "USD",
       "exchange": "CCC",
-      "market_time": "2027-01-01T18:04:58+00:00",
-      "market_time_kst": "2027-01-02 03:04 KST",
+      "market_time": "2027-01-01T19:01:21+00:00",
+      "market_time_kst": "2027-01-02 04:01 KST",
       "history": [
         {
           "t": "2026-12-03",
@@ -3313,21 +3313,21 @@
           "o": 49322.4375,
           "h": 49581.5977,
           "l": 48735.4883,
-          "c": 49120.3789,
-          "v": 14617946112
+          "c": 48915.2812,
+          "v": 14640724992
         }
       ],
-      "change_pct": -0.41
+      "change_pct": -0.83
     },
     "eth_usd": {
       "symbol": "ETH-USD",
-      "price": 1616.8,
+      "price": 1610.74,
       "prev_close": 1597.6094,
       "prev_close_source": "history[2026-12-31]",
       "currency": "USD",
       "exchange": "CCC",
-      "market_time": "2027-01-01T18:04:57+00:00",
-      "market_time_kst": "2027-01-02 03:04 KST",
+      "market_time": "2027-01-01T19:01:20+00:00",
+      "market_time_kst": "2027-01-02 04:01 KST",
       "history": [
         {
           "t": "2026-12-03",
@@ -3566,11 +3566,11 @@
           "o": 1597.6152,
           "h": 1624.6129,
           "l": 1584.8401,
-          "c": 1616.8,
-          "v": 5423073280
+          "c": 1610.74,
+          "v": 5356962304
         }
       ],
-      "change_pct": 1.2
+      "change_pct": 0.82
     },
     "gold_intl": {
       "symbol": "GC=F",
@@ -6299,14 +6299,6 @@
           "l": 25045.0996,
           "c": 25309.9004,
           "v": 202000
-        },
-        {
-          "t": "2027-01-01",
-          "o": 25206.3008,
-          "h": 25339.9492,
-          "l": 25138.8008,
-          "c": 25275.5,
-          "v": 0
         }
       ],
       "change_pct": -0.14
