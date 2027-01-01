@@ -1,8 +1,8 @@
 {
   "schema_version": "1.1",
   "source": "Yahoo Finance v8 chart API (GitHub Actions, true daily prev_close)",
-  "updated_at_utc": "2027-01-01T09:36:26.566866+00:00",
-  "updated_at_kst": "2027-01-01 18:36 KST",
+  "updated_at_utc": "2027-01-01T10:33:26.705060+00:00",
+  "updated_at_kst": "2027-01-01 19:33 KST",
   "updated_ok": 34,
   "updated_failed": 0,
   "tickers": {
@@ -3068,13 +3068,13 @@
     },
     "btc_usd": {
       "symbol": "BTC-USD",
-      "price": 49495.56,
+      "price": 49412.39,
       "prev_close": 49323.1875,
       "prev_close_source": "history[2026-12-31]",
       "currency": "USD",
       "exchange": "CCC",
-      "market_time": "2027-01-01T09:36:27+00:00",
-      "market_time_kst": "2027-01-01 18:36 KST",
+      "market_time": "2027-01-01T10:33:26+00:00",
+      "market_time_kst": "2027-01-01 19:33 KST",
       "history": [
         {
           "t": "2026-12-03",
@@ -3311,23 +3311,23 @@
         {
           "t": "2027-01-01",
           "o": 49322.4375,
-          "h": 49495.6914,
+          "h": 49531.6289,
           "l": 49060.9336,
-          "c": 49495.5586,
-          "v": 20733980672
+          "c": 49412.3906,
+          "v": 20429137920
         }
       ],
-      "change_pct": 0.35
+      "change_pct": 0.18
     },
     "eth_usd": {
       "symbol": "ETH-USD",
-      "price": 1607.64,
+      "price": 1612.66,
       "prev_close": 1597.6094,
       "prev_close_source": "history[2026-12-31]",
       "currency": "USD",
       "exchange": "CCC",
-      "market_time": "2027-01-01T09:36:22+00:00",
-      "market_time_kst": "2027-01-01 18:36 KST",
+      "market_time": "2027-01-01T10:33:24+00:00",
+      "market_time_kst": "2027-01-01 19:33 KST",
       "history": [
         {
           "t": "2026-12-03",
@@ -3564,13 +3564,13 @@
         {
           "t": "2027-01-01",
           "o": 1597.6152,
-          "h": 1607.7886,
+          "h": 1614.0314,
           "l": 1584.8401,
-          "c": 1607.64,
-          "v": 7355286528
+          "c": 1612.66,
+          "v": 7256385536
         }
       ],
-      "change_pct": 0.63
+      "change_pct": 0.94
     },
     "gold_intl": {
       "symbol": "GC=F",
@@ -4146,8 +4146,8 @@
       "prev_close_source": "history[2026-12-31]",
       "currency": "KRW",
       "exchange": "CCY",
-      "market_time": "2027-01-01T08:30:53+00:00",
-      "market_time_kst": "2027-01-01 17:30 KST",
+      "market_time": "2027-01-01T10:30:20+00:00",
+      "market_time_kst": "2027-01-01 19:30 KST",
       "history": [
         {
           "t": "2026-12-01",
@@ -4540,8 +4540,8 @@
       "prev_close_source": "fallback.current_price",
       "currency": "KRW",
       "exchange": "CCY",
-      "market_time": "2027-01-01T09:00:44+00:00",
-      "market_time_kst": "2027-01-01 18:00 KST",
+      "market_time": "2027-01-01T10:30:41+00:00",
+      "market_time_kst": "2027-01-01 19:30 KST",
       "history": [
         {
           "t": "2027-01-01",
@@ -6116,13 +6116,13 @@
     },
     "nifty": {
       "symbol": "^NSEI",
-      "price": 25289.7,
+      "price": 25275.5,
       "prev_close": 25309.9004,
       "prev_close_source": "history[2026-12-31]",
       "currency": "INR",
       "exchange": "NSI",
-      "market_time": "2027-01-01T09:36:33+00:00",
-      "market_time_kst": "2027-01-01 18:36 KST",
+      "market_time": "2027-01-01T10:11:11+00:00",
+      "market_time_kst": "2027-01-01 19:11 KST",
       "history": [
         {
           "t": "2026-12-01",
@@ -6305,11 +6305,11 @@
           "o": 25206.3008,
           "h": 25339.9492,
           "l": 25138.8008,
-          "c": 25289.6992,
+          "c": 25275.5,
           "v": 0
         }
       ],
-      "change_pct": -0.08
+      "change_pct": -0.14
     },
     "jpykrw": {
       "symbol": "JPYKRW=X*100",
@@ -6318,8 +6318,8 @@
       "prev_close_source": "derived(usdkrw.prev_close/usdjpy.prev_close)",
       "change_pct": -0.59,
       "currency": "KRW",
-      "market_time": "2027-01-01T08:30:53+00:00",
-      "market_time_kst": "2027-01-01 17:30 KST",
+      "market_time": "2027-01-01T10:30:20+00:00",
+      "market_time_kst": "2027-01-01 19:30 KST",
       "history": [
         {
           "t": "2026-12-01",
