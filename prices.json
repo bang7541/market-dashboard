@@ -1,8 +1,8 @@
 {
   "schema_version": "1.1",
   "source": "Yahoo Finance v8 chart API (GitHub Actions, true daily prev_close)",
-  "updated_at_utc": "2027-01-02T02:29:30.797953+00:00",
-  "updated_at_kst": "2027-01-02 11:29 KST",
+  "updated_at_utc": "2027-01-02T03:18:22.584867+00:00",
+  "updated_at_kst": "2027-01-02 12:18 KST",
   "updated_ok": 34,
   "updated_failed": 0,
   "tickers": {
@@ -3068,13 +3068,13 @@
     },
     "btc_usd": {
       "symbol": "BTC-USD",
-      "price": 47177.87,
+      "price": 47135.87,
       "prev_close": 49323.1875,
       "prev_close_source": "history[2026-12-31]",
       "currency": "USD",
       "exchange": "CCC",
-      "market_time": "2027-01-02T02:29:29+00:00",
-      "market_time_kst": "2027-01-02 11:29 KST",
+      "market_time": "2027-01-02T03:18:20+00:00",
+      "market_time_kst": "2027-01-02 12:18 KST",
       "history": [
         {
           "t": "2026-12-03",
@@ -3313,21 +3313,21 @@
           "o": 47337.4414,
           "h": 47337.4414,
           "l": 46574.4062,
-          "c": 47177.8711,
-          "v": 17915400192
+          "c": 47135.8711,
+          "v": 18079905792
         }
       ],
-      "change_pct": -4.35
+      "change_pct": -4.43
     },
     "eth_usd": {
       "symbol": "ETH-USD",
-      "price": 1543.81,
+      "price": 1541.46,
       "prev_close": 1597.6094,
       "prev_close_source": "history[2026-12-31]",
       "currency": "USD",
       "exchange": "CCC",
-      "market_time": "2027-01-02T02:29:30+00:00",
-      "market_time_kst": "2027-01-02 11:29 KST",
+      "market_time": "2027-01-02T03:18:18+00:00",
+      "market_time_kst": "2027-01-02 12:18 KST",
       "history": [
         {
           "t": "2026-12-03",
@@ -3566,11 +3566,11 @@
           "o": 1548.7233,
           "h": 1550.0525,
           "l": 1528.4559,
-          "c": 1543.8101,
-          "v": 6731099136
+          "c": 1541.46,
+          "v": 6783838208
         }
       ],
-      "change_pct": -3.37
+      "change_pct": -3.51
     },
     "gold_intl": {
       "symbol": "GC=F",
