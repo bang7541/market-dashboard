@@ -1,8 +1,8 @@
 {
   "schema_version": "1.1",
   "source": "Yahoo Finance v8 chart API (GitHub Actions, true daily prev_close)",
-  "updated_at_utc": "2027-01-02T01:34:40.874216+00:00",
-  "updated_at_kst": "2027-01-02 10:34 KST",
+  "updated_at_utc": "2027-01-02T02:29:30.797953+00:00",
+  "updated_at_kst": "2027-01-02 11:29 KST",
   "updated_ok": 34,
   "updated_failed": 0,
   "tickers": {
@@ -3068,13 +3068,13 @@
     },
     "btc_usd": {
       "symbol": "BTC-USD",
-      "price": 47106.22,
+      "price": 47177.87,
       "prev_close": 49323.1875,
       "prev_close_source": "history[2026-12-31]",
       "currency": "USD",
       "exchange": "CCC",
-      "market_time": "2027-01-02T01:34:40+00:00",
-      "market_time_kst": "2027-01-02 10:34 KST",
+      "market_time": "2027-01-02T02:29:29+00:00",
+      "market_time_kst": "2027-01-02 11:29 KST",
       "history": [
         {
           "t": "2026-12-03",
@@ -3313,21 +3313,21 @@
           "o": 47337.4414,
           "h": 47337.4414,
           "l": 46574.4062,
-          "c": 47106.2188,
-          "v": 18323509248
+          "c": 47177.8711,
+          "v": 17915400192
         }
       ],
-      "change_pct": -4.49
+      "change_pct": -4.35
     },
     "eth_usd": {
       "symbol": "ETH-USD",
-      "price": 1546.46,
+      "price": 1543.81,
       "prev_close": 1597.6094,
       "prev_close_source": "history[2026-12-31]",
       "currency": "USD",
       "exchange": "CCC",
-      "market_time": "2027-01-02T01:34:39+00:00",
-      "market_time_kst": "2027-01-02 10:34 KST",
+      "market_time": "2027-01-02T02:29:30+00:00",
+      "market_time_kst": "2027-01-02 11:29 KST",
       "history": [
         {
           "t": "2026-12-03",
@@ -3564,13 +3564,13 @@
         {
           "t": "2027-01-02",
           "o": 1548.7233,
-          "h": 1548.7233,
+          "h": 1550.0525,
           "l": 1528.4559,
-          "c": 1546.46,
-          "v": 6710984704
+          "c": 1543.8101,
+          "v": 6731099136
         }
       ],
-      "change_pct": -3.2
+      "change_pct": -3.37
     },
     "gold_intl": {
       "symbol": "GC=F",
@@ -5690,7 +5690,7 @@
     },
     "ssec": {
       "symbol": "000001.SS",
-      "price": 3610.972,
+      "price": 3610.9717,
       "prev_close": 3583.5691,
       "prev_close_source": "history[2026-12-30]",
       "currency": "CNY",
