@@ -1,8 +1,8 @@
 {
   "schema_version": "1.1",
   "source": "Yahoo Finance v8 chart API (GitHub Actions, true daily prev_close)",
-  "updated_at_utc": "2027-01-02T04:20:10.095124+00:00",
-  "updated_at_kst": "2027-01-02 13:20 KST",
+  "updated_at_utc": "2027-01-02T05:16:03.387950+00:00",
+  "updated_at_kst": "2027-01-02 14:16 KST",
   "updated_ok": 34,
   "updated_failed": 0,
   "tickers": {
@@ -3068,13 +3068,13 @@
     },
     "btc_usd": {
       "symbol": "BTC-USD",
-      "price": 47079.13,
+      "price": 47012.42,
       "prev_close": 49323.1875,
       "prev_close_source": "history[2026-12-31]",
       "currency": "USD",
       "exchange": "CCC",
-      "market_time": "2027-01-02T04:20:09+00:00",
-      "market_time_kst": "2027-01-02 13:20 KST",
+      "market_time": "2027-01-02T05:16:01+00:00",
+      "market_time_kst": "2027-01-02 14:16 KST",
       "history": [
         {
           "t": "2026-12-03",
@@ -3313,21 +3313,21 @@
           "o": 47337.4414,
           "h": 47337.4414,
           "l": 46574.4062,
-          "c": 47079.1289,
-          "v": 18492358656
+          "c": 47012.4219,
+          "v": 18816958464
         }
       ],
-      "change_pct": -4.55
+      "change_pct": -4.68
     },
     "eth_usd": {
       "symbol": "ETH-USD",
-      "price": 1536.57,
+      "price": 1532.32,
       "prev_close": 1597.6094,
       "prev_close_source": "history[2026-12-31]",
       "currency": "USD",
       "exchange": "CCC",
-      "market_time": "2027-01-02T04:20:10+00:00",
-      "market_time_kst": "2027-01-02 13:20 KST",
+      "market_time": "2027-01-02T05:16:01+00:00",
+      "market_time_kst": "2027-01-02 14:16 KST",
       "history": [
         {
           "t": "2026-12-03",
@@ -3566,11 +3566,11 @@
           "o": 1548.7233,
           "h": 1550.0525,
           "l": 1528.4559,
-          "c": 1536.5699,
-          "v": 6949859328
+          "c": 1532.3199,
+          "v": 7098753024
         }
       ],
-      "change_pct": -3.82
+      "change_pct": -4.09
     },
     "gold_intl": {
       "symbol": "GC=F",
