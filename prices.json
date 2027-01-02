@@ -1,8 +1,8 @@
 {
   "schema_version": "1.1",
   "source": "Yahoo Finance v8 chart API (GitHub Actions, true daily prev_close)",
-  "updated_at_utc": "2027-01-02T08:16:23.701688+00:00",
-  "updated_at_kst": "2027-01-02 17:16 KST",
+  "updated_at_utc": "2027-01-02T09:12:17.981832+00:00",
+  "updated_at_kst": "2027-01-02 18:12 KST",
   "updated_ok": 34,
   "updated_failed": 0,
   "tickers": {
@@ -3068,13 +3068,13 @@
     },
     "btc_usd": {
       "symbol": "BTC-USD",
-      "price": 46806.75,
+      "price": 46951.38,
       "prev_close": 47345.8477,
       "prev_close_source": "history[2027-01-01]",
       "currency": "USD",
       "exchange": "CCC",
-      "market_time": "2027-01-02T08:16:24+00:00",
-      "market_time_kst": "2027-01-02 17:16 KST",
+      "market_time": "2027-01-02T09:12:16+00:00",
+      "market_time_kst": "2027-01-02 18:12 KST",
       "history": [
         {
           "t": "2026-12-04",
@@ -3313,21 +3313,21 @@
           "o": 47337.4414,
           "h": 47337.4414,
           "l": 46574.4062,
-          "c": 46806.75,
-          "v": 19910266880
+          "c": 46951.3789,
+          "v": 20156844032
         }
       ],
-      "change_pct": -1.14
+      "change_pct": -0.83
     },
     "eth_usd": {
       "symbol": "ETH-USD",
-      "price": 1518.66,
+      "price": 1525.25,
       "prev_close": 1548.7594,
       "prev_close_source": "history[2027-01-01]",
       "currency": "USD",
       "exchange": "CCC",
-      "market_time": "2027-01-02T08:16:21+00:00",
-      "market_time_kst": "2027-01-02 17:16 KST",
+      "market_time": "2027-01-02T09:12:20+00:00",
+      "market_time_kst": "2027-01-02 18:12 KST",
       "history": [
         {
           "t": "2026-12-04",
@@ -3565,12 +3565,12 @@
           "t": "2027-01-02",
           "o": 1548.7233,
           "h": 1550.0525,
-          "l": 1519.5223,
-          "c": 1518.66,
-          "v": 7557006848
+          "l": 1518.6359,
+          "c": 1525.25,
+          "v": 7551632896
         }
       ],
-      "change_pct": -1.94
+      "change_pct": -1.52
     },
     "gold_intl": {
       "symbol": "GC=F",
@@ -6105,8 +6105,8 @@
       "prev_close_source": "history[2026-12-31]",
       "currency": "INR",
       "exchange": "NSI",
-      "market_time": "2027-01-01T10:00:00+00:00",
-      "market_time_kst": "2027-01-01 19:00 KST",
+      "market_time": "2027-01-01T10:11:11+00:00",
+      "market_time_kst": "2027-01-01 19:11 KST",
       "history": [
         {
           "t": "2026-12-01",
